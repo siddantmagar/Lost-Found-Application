@@ -4,6 +4,34 @@
 
 **URL**: https://lovable.dev/projects/9e637ed9-a8e3-49fc-8a2b-a273b807c0e8
 
+## 🏆 Achievement
+
+
+This project was developed during the Vibe Coding Hackathon at our college, where it secured the **Runner-Up position**.
+
+
+## 💡 Key Innovation
+
+
+A unique feature implemented in this system is the **false claim reporting mechanism**.
+Even if an item is marked as "claimed", users can raise a warning if it has been collected by the wrong person.
+
+
+This ensures:
+
+
+* Prevention of fraudulent claims
+* Increased reliability of the lost & found system
+* Better chances for the real owner to recover their item
+
+
+## 👥 Contribution
+
+
+This was a team-based hackathon project, where I contributed to the development and implementation of core features and system logic.
+
+
+
 ## How can I edit this code?
 
 There are several ways of editing your application.
