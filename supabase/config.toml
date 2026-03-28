@@ -1,0 +1,4 @@
+project_id = "ojikicstwezsfymyjpsz"
+
+[functions.auto-archive]
+verify_jwt = false
